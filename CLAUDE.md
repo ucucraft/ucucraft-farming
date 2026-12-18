@@ -8,4 +8,4 @@ Paper plugin (Paper 26.4, Java 25) that adds twelve regional crops. They grow on
 - Build and test with `sh gradlew build`. Composite builds pick up `../ucucraft-items`, `../ucucraft-weather` and `../ucucraft-natural-resources`. Without them, put their jars in `libs/`.
 - Test on a scratch Paper server with its own port and a fresh world, never on the running servers. TEST_PROTOCOL.md lists the in-game checks.
 
-[Plugin conventions](https://github.com/n1n1n1q/ucucraft-map/blob/main/CONVENTIONS.md) · [Workspace map](https://github.com/n1n1n1q/ucucraft-map/blob/main/WORKSPACE_MAP.md)
+[Plugin conventions](https://github.com/ucucraft/ucucraft-map/blob/main/CONVENTIONS.md) · [Workspace map](https://github.com/ucucraft/ucucraft-map/blob/main/WORKSPACE_MAP.md)
