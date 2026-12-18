@@ -1,0 +1,30 @@
+name: UcucraftFarming
+main: net.ucucraft.farming.FarmingPlugin
+version: '${version}'
+api-version: '26.4'
+author: Ucucraft
+description: Regional crops that grow with the weather, season and land, and a kitchen of warming and cooling food.
+depend: [UcucraftItems]
+softdepend: [UcucraftWeather, UcucraftNaturalResources]
+
+commands:
+  farm:
+    description: Crops, where they grow and how the one you look at is doing.
+    usage: /farm <help|crops|info|grow|reload>
+
+permissions:
+  ucucraft.farming.use:
+    description: /farm help, crops and info.
+    default: true
+  ucucraft.farming.admin:
+    description: Every /farm admin command.
+    default: op
+    children:
+      ucucraft.farming.admin.grow: true
+      ucucraft.farming.admin.reload: true
+  ucucraft.farming.admin.grow:
+    description: /farm grow, ripen the crop you look at by stages.
+    default: op
+  ucucraft.farming.admin.reload:
+    description: /farm reload.
+    default: op

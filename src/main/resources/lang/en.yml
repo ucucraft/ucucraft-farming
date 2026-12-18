@@ -1,0 +1,93 @@
+prefix: "<dark_gray>[</dark_gray><#d9a441>Farm</#d9a441><dark_gray>]</dark_gray> "
+no-permission: "<red>You don't have permission to do that."
+players-only: "<red>Run this in game."
+reloaded: "<green>Farming reloaded: <white><crops></white> crops, <white><planted></white> planted nearby."
+
+help:
+  header: "<#d9a441>Farm commands"
+  lines:
+    - "<white>/farm crops</white> <gray>· every crop, where it grows and its best temperature"
+    - "<white>/farm info</white> <gray>· how the crop you look at is doing"
+    - "<gray>Plant seeds on farmland. Right-click a crop to see how it grows, and to harvest it when ripe."
+  admin:
+    - "<white>/farm grow [stages]</white> <gray>· ripen the crop you look at"
+    - "<white>/farm reload</white> <gray>· reload the configuration and language"
+
+crops:
+  header: "<#d9a441>Crops <gray>· home lands · best temperature"
+  line: "<white><crop></white> <gray>(<kind>) · <where> · <from>–<to> °C"
+  annual: "annual"
+  perennial: "perennial"
+  rice: "Rice"
+  corn: "Corn"
+  tomato: "Tomato"
+  chili: "Chili"
+  barley: "Barley"
+  flax: "Flax"
+  lettuce: "Lettuce"
+  grapes: "Grapes"
+  tea: "Tea"
+  coffee: "Coffee"
+  cranberries: "Cranberries"
+  cloudberries: "Cloudberries"
+
+info:
+  none: "<gray>Look at a crop or the farmland under it."
+
+plant:
+  foreign: "<red><crop> won't grow here. <gray>Home: <white><where>"
+  kindred: "<yellow><crop> grows slowly away from home. <gray>Home: <white><where>"
+  paddy: "<yellow><crop> needs water beside its farmland."
+
+care:
+  covered: "<aqua><crop> is covered from frost for <days> days."
+
+# The line shown when you right-click a growing crop: then one reason, then whether it is covered.
+status:
+  line: "<white><crop></white> <gray><stage>/4 · <percent>% · <temperature> °C · "
+  unknown: "<gray>An unknown crop."
+  ripe: "<green>Ripe: right-click to harvest"
+  foreign: "<red>Not suited to this land"
+  dark: "<red>Too dark"
+  cold: "<aqua>Too cold (grows from <min> °C)"
+  hot: "<red>Too hot (grows below <max> °C)"
+  paddy: "<yellow>Needs water beside it"
+  dry: "<yellow>Dry soil"
+  kindred: "<yellow>Away from home: slow"
+  well: "<green>Growing well"
+  cool: "<yellow>Cool: slow (best from <from> °C)"
+  warm: "<yellow>Warm: slow (best up to <to> °C)"
+  misty: "<green>Thriving in the mist"
+  covered: " <gray>· <aqua>frost cloth"
+
+regions:
+  heartland: "Heartland"
+  westwood: "Westwood"
+  stormcrown: "Stormcrown"
+  blackmere: "Blackmere"
+  silverbirch: "Silverbirch"
+  glacier: "Glacier"
+  snowpine: "Snowpine"
+  shiverfjord: "Shiverfjord"
+  sunscar: "Sunscar"
+  dunesea: "Dunesea"
+  emberleaf: "Emberleaf"
+  rustreach: "Rustreach"
+  lanternport: "Lanternport"
+  kharadun: "Kharadun"
+  breezespire: "Breezespire"
+  aurum: "Aurum"
+  verdhollow: "Verdhollow"
+  mirewood: "Mirewood"
+  starfall: "Starfall"
+  floes: "Floes"
+
+belts:
+  polar: "polar"
+  subarctic: "subarctic"
+  boreal: "boreal"
+  cool_temperate: "cool temperate"
+  temperate: "temperate"
+  warm_temperate: "warm temperate"
+  subtropical: "subtropical"
+  tropical: "tropical"

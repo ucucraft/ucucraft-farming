@@ -1,0 +1,92 @@
+prefix: "<dark_gray>[</dark_gray><#d9a441>Ферма</#d9a441><dark_gray>]</dark_gray> "
+no-permission: "<red>У вас немає прав на цю дію."
+players-only: "<red>Виконайте це в грі."
+reloaded: "<green>Фермерство перезавантажено: культур <white><crops></white>, посаджено поруч <white><planted></white>."
+
+help:
+  header: "<#d9a441>Команди ферми"
+  lines:
+    - "<white>/farm crops</white> <gray>· усі культури, де ростуть і найкраща температура"
+    - "<white>/farm info</white> <gray>· як почувається культура, на яку дивитесь"
+    - "<gray>Сійте насіння на зораній землі. ПКМ по рослині показує, як вона росте, а стиглу — збирає."
+  admin:
+    - "<white>/farm grow [стадії]</white> <gray>· дозріти культуру, на яку дивитесь"
+    - "<white>/farm reload</white> <gray>· перезавантажити конфігурацію й мову"
+
+crops:
+  header: "<#d9a441>Культури <gray>· рідні краї · найкраща температура"
+  line: "<white><crop></white> <gray>(<kind>) · <where> · <from>–<to> °C"
+  annual: "однорічна"
+  perennial: "багаторічна"
+  rice: "Рис"
+  corn: "Кукурудза"
+  tomato: "Томат"
+  chili: "Чилі"
+  barley: "Ячмінь"
+  flax: "Льон"
+  lettuce: "Салат"
+  grapes: "Виноград"
+  tea: "Чай"
+  coffee: "Кава"
+  cranberries: "Журавлина"
+  cloudberries: "Морошка"
+
+info:
+  none: "<gray>Подивіться на рослину або на землю під нею."
+
+plant:
+  foreign: "<red><crop> тут не росте. <gray>Рідні краї: <white><where>"
+  kindred: "<yellow><crop> росте повільно далеко від дому. <gray>Рідні краї: <white><where>"
+  paddy: "<yellow><crop> потребує води поруч із ріллею."
+
+care:
+  covered: "<aqua><crop> вкрито від морозу на <days> дн."
+
+status:
+  line: "<white><crop></white> <gray><stage>/4 · <percent>% · <temperature> °C · "
+  unknown: "<gray>Невідома культура."
+  ripe: "<green>Достигло: ПКМ, щоб зібрати"
+  foreign: "<red>Цій землі не підходить"
+  dark: "<red>Затемно"
+  cold: "<aqua>Занадто холодно (росте від <min> °C)"
+  hot: "<red>Занадто спекотно (росте нижче <max> °C)"
+  paddy: "<yellow>Потрібна вода поруч"
+  dry: "<yellow>Суха земля"
+  kindred: "<yellow>Далеко від дому: повільно"
+  well: "<green>Росте добре"
+  cool: "<yellow>Прохолодно: повільно (найкраще від <from> °C)"
+  warm: "<yellow>Тепло: повільно (найкраще до <to> °C)"
+  misty: "<green>Буяє в тумані"
+  covered: " <gray>· <aqua>укривне полотно"
+
+regions:
+  heartland: "Heartland"
+  westwood: "Westwood"
+  stormcrown: "Stormcrown"
+  blackmere: "Blackmere"
+  silverbirch: "Silverbirch"
+  glacier: "Glacier"
+  snowpine: "Snowpine"
+  shiverfjord: "Shiverfjord"
+  sunscar: "Sunscar"
+  dunesea: "Dunesea"
+  emberleaf: "Emberleaf"
+  rustreach: "Rustreach"
+  lanternport: "Lanternport"
+  kharadun: "Kharadun"
+  breezespire: "Breezespire"
+  aurum: "Aurum"
+  verdhollow: "Verdhollow"
+  mirewood: "Mirewood"
+  starfall: "Starfall"
+  floes: "Floes"
+
+belts:
+  polar: "полярний"
+  subarctic: "субарктичний"
+  boreal: "бореальний"
+  cool_temperate: "прохолодний помірний"
+  temperate: "помірний"
+  warm_temperate: "теплий помірний"
+  subtropical: "субтропічний"
+  tropical: "тропічний"
