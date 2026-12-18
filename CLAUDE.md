@@ -9,3 +9,5 @@ Paper plugin (Paper 26.4, Java 25) that adds twelve regional crops. They grow on
 - Test on a scratch Paper server with its own port and a fresh world, never on the running servers. TEST_PROTOCOL.md lists the in-game checks.
 
 [Plugin conventions](https://github.com/ucucraft/ucucraft-map/blob/main/CONVENTIONS.md) · [Workspace map](https://github.com/ucucraft/ucucraft-map/blob/main/WORKSPACE_MAP.md)
+
+- Known bugs and what is still to test live in [TESTING.md](TESTING.md), one GitHub issue per entry. Add an entry when you find a bug or leave something untested, then run `scripts/sync_issues.py` from ucucraft/.github to open its issue.
