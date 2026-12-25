@@ -217,10 +217,10 @@ final class Field implements Listener {
 
     /** Every update period: all loaded crops. */
     void tick() {
-        for (var it = crops.entrySet().iterator(); it.hasNext(); ) {
-            var entry = it.next();
+        // A copy: frost kills a crop inside update, which takes it out of the map.
+        for (var entry : java.util.List.copyOf(crops.entrySet())) {
             if (!(Bukkit.getEntity(entry.getValue()) instanceof Interaction e) || !e.isValid()) {
-                it.remove();
+                crops.remove(entry.getKey(), entry.getValue());
                 continue;
             }
             update(e);
