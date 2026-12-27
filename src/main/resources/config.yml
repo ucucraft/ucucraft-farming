@@ -30,8 +30,8 @@ weather:
   storm-flatten-chance: 0.25
 
 seeds:
-  # Breaking grass or ferns: chance of one seed of a crop at home there (kindred crops a quarter as often).
-  grass-chance: 0.04
+  # Breaking grass, dry grass, dead bushes or ferns: chance of one seed of a crop at home there (kindred crops a quarter as often).
+  grass-chance: 0.12
 
 care:
   # Bone meal: share of the whole growth, at home (scaled by kindred-speed elsewhere).

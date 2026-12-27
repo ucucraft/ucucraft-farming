@@ -168,10 +168,14 @@ final class FarmListener implements Listener {
 
     // ------------------------------------------------------------------ seeds from the wild
 
+    /** Plants that may hold a wild seed. The dry ones are most of what grows in the deserts. */
+    private static final java.util.Set<Material> WILD = java.util.Set.of(Material.SHORT_GRASS, Material.TALL_GRASS,
+        Material.FERN, Material.LARGE_FERN, Material.SHORT_DRY_GRASS, Material.TALL_DRY_GRASS, Material.DEAD_BUSH);
+
     @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
     public void grass(BlockBreakEvent event) {
         Material m = event.getBlock().getType();
-        if (m != Material.SHORT_GRASS && m != Material.TALL_GRASS && m != Material.FERN && m != Material.LARGE_FERN) return;
+        if (!WILD.contains(m)) return;
         if (event.getPlayer().getGameMode() == GameMode.CREATIVE) return;
         var random = ThreadLocalRandom.current();
         if (random.nextDouble() >= plugin.grassChance()) return;

@@ -23,7 +23,7 @@ Requires **UcucraftItems** (seeds, harvests, dishes and every model). **Ucucraft
 
 ## Playing
 
-- **Seeds**: breaking grass or ferns sometimes drops a seed of a crop at home there. Kindred crops drop a quarter as often.
+- **Seeds**: breaking grass, dry grass, dead bushes or ferns sometimes drops a seed of a crop at home there. Kindred crops drop a quarter as often.
 - **Planting**: right-click farmland with seeds. Planting is refused where the crop is foreign. Away from home the action bar warns that it will be slow.
 - **Growing**: four stages. Speed = temperature curve × land (home 1, kindred 0.25) × water (fully wet farmland or rain on it, else 0.35) × light (sky or block light 9+). Paddy crops without water beside them grow at 0.15. Tea likes fog.
 - **Weather**: on a night at or below its frost temperature an exposed young annual loses a stage, and a sprout dies. Ripe plants and perennials only stall. A storm can flatten tall corn by a stage. Each happens at most once a day per plant.
