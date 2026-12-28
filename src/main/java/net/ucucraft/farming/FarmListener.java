@@ -121,7 +121,9 @@ final class FarmListener implements Listener {
         int amount = crop.yield()[0] + (crop.yield()[1] > crop.yield()[0] ? random.nextInt(crop.yield()[1] - crop.yield()[0] + 1) : 0);
         var here = field.climate().at(field.block(e));
         if (Growth.place(crop, here.region(), here.belt()) == Growth.Place.HOME && random.nextDouble() < plugin.homeBonus()) amount++;
-        drop(at, crop.produce(), amount);
+        var event = new net.ucucraft.items.api.CropHarvestEvent(p, crop.id(), amount);
+        plugin.getServer().getPluginManager().callEvent(event);
+        drop(at, crop.produce(), event.getAmount());
         e.getWorld().playSound(at, Sound.BLOCK_CROP_BREAK, 1f, 1f);
         if (crop.perennial()) {
             field.progress(e, crop, Growth.REGROW);
